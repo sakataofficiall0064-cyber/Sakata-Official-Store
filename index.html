@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Sakata Official</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #050505;
+  color: #fff;
+}
+
+/* PARTICLES */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.loader {
+  border: 3px solid #111;
+  border-top: 3px solid #00ffe0;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+.logo {
+  color: #00ffe0;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00ffe0;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.hero span {
+  color: #00ffe0;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+/* BUTTON */
+.btn-group {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 8px;
+  border: 1px solid #00ffe0;
+  color: #00ffe0;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #00ffe0;
+  color: #000;
+  box-shadow: 0 0 12px #00ffe0;
+}
+
+/* SECTION */
+section {
+  padding: 80px 8%;
+  position: relative;
+  z-index: 2;
+}
+
+/* PRODUCTS */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 220px;
+  background: rgba(15,15,15,0.8);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  border: 1px solid #00ffe0;
+  transform: translateY(-6px);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  position: relative;
+  z-index: 2;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div id="loader">
+  <div class="loader"></div>
+</div>
+
+<header>
+  <div class="logo">Sakata</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Product</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Sakata <span>Official</span></h1>
+  <p>Premium Script • Bot Developer • Digital Product</p>
+
+  <div class="btn-group">
+    <a href="https://t.me/SakataOfficiall" class="btn">Contact Telegram</a>
+    <a href="https://t.me/InformationSakata" class="btn">Channel Telegram</a>
+    <a href="https://whatsapp.com/channel/0029VbBznRJBfxo2IqrhLD18" class="btn">Channel WhatsApp</a>
+    <a href="https://sociabuzz.com/sakata_123" target="_blank" class="btn">Donate 💖</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p style="color:#aaa; margin-top:10px;">
+    Sakata Official adalah penyedia script premium, bot automation, dan layanan digital modern dengan kualitas tinggi, performa stabil, dan fitur yang terus berkembang.
+  </p>
+</section>
+
+<section class="projects" id="projects">
+
+  <div class="card">
+    <h3>WhatsApp Bot MD</h3>
+    <p>Bot WhatsApp modern dengan auto reply & automation system.</p>
+  </div>
+
+  <div class="card">
+    <h3>Telegram Bot Modular</h3>
+    <p>Bot Telegram dengan sistem modular & fitur lengkap.</p>
+  </div>
+
+  <div class="card">
+    <h3>WhatsApp Script Tools</h3>
+    <p>Tools automation performa tinggi untuk kebutuhan WhatsApp.</p>
+  </div>
+
+  <div class="card">
+    <h3>Panel Hosting</h3>
+    <p>Server cepat, stabil, dan siap untuk bot.</p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="color:#aaa;">Hubungi via WhatsApp atau Telegram.</p>
+</section>
+
+<footer>
+  © 2026 Sakata Official
+</footer>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+window.onload = () => {
+  setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+  }, 1200);
+};
+
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 40 },
+    color: { value: "#00ffe0" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 120,
+      color: "#00ffe0",
+      opacity: 0.3,
+      width: 1
+    },
+    move: {
+      enable: true,
+      speed: 1
+    }
+  }
+});
+</script>
+
+</body>
+</html>
